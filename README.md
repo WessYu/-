@@ -1,37 +1,49 @@
 # Nocturna Atelier
 
-Loja fictícia com identidade visual escura, catálogo de produtos e fluxo simples de compra.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WessYu/WessYu/main/readme-assets/Nocturna-Atelier-cover.svg" alt="Nocturna Atelier" width="100%" />
+</p>
+
+<p align="center"><strong>E-commerce conceitual de estética dark com catálogo, carrinho, checkout e API local.</strong></p>
+
+## Demo
+
+<p align="center"><img src="https://raw.githubusercontent.com/WessYu/WessYu/main/readme-assets/Nocturna-Atelier-demo.gif" alt="Fluxo animado do Nocturna Atelier" width="720" /></p>
+
+## Sobre
+
+O **Nocturna Atelier** explora uma direção visual escura aplicada a um fluxo completo de loja. O projeto combina catálogo, carrinho persistente por sessão, checkout e criação de pedidos com uma API local simples.
 
 ## Funcionalidades
 
-- Catálogo de produtos
-- Carrinho com persistência por sessão
-- Checkout com criação de pedido
-- Newsletter
-- Animações de entrada
-- Layout responsivo
-- API local em Python
+- catálogo de produtos;
+- carrinho com persistência por sessão;
+- checkout e criação de pedido;
+- newsletter;
+- animações de entrada;
+- layout responsivo;
+- API local em Python;
+- persistência em JSON.
 
-## Tecnologias
+## Stack
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - Python
 - JSON
 
-## Executar localmente
+## Executando localmente
 
 ```bash
+git clone https://github.com/WessYu/Nocturna-Atelier.git
+cd Nocturna-Atelier
 py server.py
 ```
 
-Depois acesse:
-
-```txt
-http://localhost:3000
-```
+Acesse `http://localhost:3000`.
 
 ## Autor
 
-Desenvolvido por [Wesley Cruz](https://github.com/WessYu).
+**Wesley Cruz**  
+[GitHub](https://github.com/WessYu) · [Portfólio](https://wessyu-arquivo.vercel.app/)
